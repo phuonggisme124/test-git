@@ -1,0 +1,18 @@
+<%@ page contentType="text/html;charset=UTF-8" %>
+<html>
+<head>
+    <title>Tra cứu giá vé tháng</title>
+</head>
+<body>
+    <h2>Tra cứu giá vé tháng</h2>
+    <form action="month-matrix" method="get">
+        <label for="origin">Điểm đi (Origin):</label><br>
+        <input type="text" id="origin" name="origin" placeholder="VD: SGN" required><br><br>
+
+        <label for="destination">Điểm đến (Destination):</label><br>
+        <input type="text" id="destination" name="destination" placeholder="VD: HAN" required><br><br>
+
+        <input type="submit" value="Tìm giá vé">
+    </form>
+</body>
+</html>
